@@ -5,6 +5,7 @@
 **Full-Stack Developer · Frontend · AI/ML**
 
 I build and ship web apps with React and Next.js, and I'm growing into backend systems, machine learning, and data science.
+Contact me for freelance work.
 
 <a href="https://www.linkedin.com/in/kyle-parsotan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://www.kylepprofile.dev"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" alt="Portfolio" /></a>
