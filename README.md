@@ -231,7 +231,7 @@ An Outamation externship focused on applying AI to convert large, unstructured m
 | Document Parser (Project 3) | Tesseract, PaddleOCR, EasyOCR, OpenCV, PIL | — |
 | Retrieval-Augmented Generation Pipeline (Project 5) | LlamaIndex, FAISS, Chroma | [Video](https://youtu.be/WjFtTYO5kzc) |
 | `split_and_route()` Pipeline (Project 7) | Gemini API, Mistral, Phi-2 | — |
-| Working UI / Command-Line Search Layer (Project 8) | Streamlit, Gradio | — |
+| Working UI / Command-Line Search Layer (Project 8) | Streamlit, Gradio | — | [Colab](https://colab.research.google.com/drive/1ZMOpnPaVPov8gdnFvVvHYMKFTqA8jccS?usp=sharing)
 | Final Report & Reflection | Google Gemini, OpenAI, Gradio, OCR, EasyPDF | — |
 
 ### Hackathons
