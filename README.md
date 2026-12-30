@@ -192,6 +192,10 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 #### Pfizer — Python, RAG, LLM, OCR
 
+Project Overview: I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
+
+Tools used: 
+
 | Project | What it does |
 | --- | --- |
 | AI Moodboard Agent | Generates moodboards with an n8n AI agent | — |
@@ -201,6 +205,9 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 | Final Project | Video presentation and conclusion | — |
 
 #### Wayfair — AI Automation with N8N
+Project Overview: 
+
+Tools used: 
 
 | Project | What it does |
 | --- | --- |
@@ -211,8 +218,9 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 | Final Project | Video presentation and conclusion | — |
 
 #### Amazon — Data Science
+Project Overview: 
 
-Python, Pandas, and text preprocessing in Google Colab.
+Tools used: Python, Pandas, and text preprocessing in Google Colab.
 
 | Project | What it does | Link |
 | --- | --- | --- |
@@ -223,7 +231,9 @@ Python, Pandas, and text preprocessing in Google Colab.
 
 #### Outmation — Data Science
 
-An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
+Project Overview: An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
+
+Tools used:
 
 | Project | Stack | Link |
 | --- | --- | --- |
