@@ -194,14 +194,13 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 Project Overview: I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
 
-Tools used: 
+Tools used: Python, RAG, OCR Engine, Google Colab
 
 | Project | What it does |
 | --- | --- |
-| AI Moodboard Agent | Generates moodboards with an n8n AI agent | — |
-| Consumer Trend Discovery AI Agent | Surfaces consumer and market trends and writes a trend report | — |
-| Competitor Monitoring AI Agent | Tracks competitor listings and produces a competitor report | — |
-| AI Insight & Content Agent | Turns the trend and competitor reports into insights and a content strategy | — |
+| Learned Python for AI-Powered Document Processing | — | [Colab](https://colab.research.google.com/drive/1aSNgAnd4VBjwX2otzmR9xITmJJWahs5a?usp=sharing)
+| Data Extraction using Python and Comparing the analyses | | — | [Colab](https://docs.google.com/document/d/1bEEpW6LrT37YSPE7dc3-t9HnEwTZsgv-jqokEzJlAro/edit?usp=sharing)
+
 | Final Project | Video presentation and conclusion | — |
 
 #### Wayfair — AI Automation with N8N
