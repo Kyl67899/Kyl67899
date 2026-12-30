@@ -190,6 +190,16 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 ### Externships
 
+#### Pfizer — Python, RAG, LLM, OCR
+
+| Project | What it does |
+| --- | --- |
+| AI Moodboard Agent | Generates moodboards with an n8n AI agent | — |
+| Consumer Trend Discovery AI Agent | Surfaces consumer and market trends and writes a trend report | — |
+| Competitor Monitoring AI Agent | Tracks competitor listings and produces a competitor report | — |
+| AI Insight & Content Agent | Turns the trend and competitor reports into insights and a content strategy | — |
+| Final Project | Video presentation and conclusion | — |
+
 #### Wayfair — AI Automation with N8N
 
 | Project | What it does |
@@ -213,13 +223,11 @@ Python, Pandas, and text preprocessing in Google Colab.
 
 #### Outmation — Data Science
 
-A document-intelligence pipeline built in Google Colab, from PDF parsing through retrieval and search.
-
-<!-- TODO: add the title of Project 1 (Google Colab, Python scripting and data processing) -->
+An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
 
 | Project | Stack | Link |
 | --- | --- | --- |
-| Scanned Document Images Preprocessor (Project 2) | PyMuPDF, pdfplumber | — |
+| Scanned Document Images Preprocessor (Project 2) | PyMuPDF, pdfplumber | — | [Colab](https://colab.research.google.com/drive/1EVJBNwU_QdAg4f77ELSTgY2i3VOpQmTk?usp=sharing)
 | Document Parser (Project 3) | Tesseract, PaddleOCR, EasyOCR, OpenCV, PIL | — |
 | Retrieval-Augmented Generation Pipeline (Project 5) | LlamaIndex, FAISS, Chroma | [Video](https://youtu.be/WjFtTYO5kzc) |
 | `split_and_route()` Pipeline (Project 7) | Gemini API, Mistral, Phi-2 | — |
