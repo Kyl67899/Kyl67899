@@ -44,7 +44,7 @@ Contact me for freelance work.
 | | |
 | --- | --- |
 | **Work with me** | [Hire Me form](https://form.typeform.com/to/gU78ojh6) · [Contra](https://contra.com/kyleparsotan_aiasd94z?utm_campaign=social_sharing&utm_medium=independent_share&utm_source=copy_link) · [Upwork](https://www.upwork.com/freelancers/~0154db529bc2946058) · [Freelancer](https://www.freelancer.com/u/WebDev764) |
-| **Profiles** | [LinkedIn](https://www.linkedin.com/in/kyle-parsotan) · [Portfolio](https://www.kylepprofile.dev) · [Social links](https://sociallinkprofile.vercel.app) · [Hashnode](https://www.hashnode.com/@csdevfe) · [Dev.to](https://www.dev.to/kyl67899) |
+| **Profiles** | [LinkedIn](https://www.linkedin.com/in/kyle-parsotan) · [Portfolio](https://www.kylepprofile.dev) · [Social links](https://sociallinkprofile.vercel.app) · [Hashnode](https://www.hashnode.com/@csdevfe) · [Dev.to](https://www.dev.to/kyl67899) | [devportfolio](https://devfolio.co/@SEDeV34)
 | **Coding** | [LeetCode](https://www.leetcode.com/kyleparsotan/) · [HackerRank](https://www.hackerrank.com/profile/kyleparsotan) · [Frontend Mentor](https://www.frontendmentor.io/profile/Kyl6789) · [DataCamp](https://www.datacamp.com/portfolio/csdevfe) |
 | **Chat** | Discord: **sedev26** · [Discord server](https://discord.gg/GabDBvcNz) · [Telegram](https://t.me/swedev748) |
 
