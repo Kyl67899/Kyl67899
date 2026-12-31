@@ -214,7 +214,7 @@ Tools used: N8N, Docker, Presentation, Communication, Slack
 | Consumer Trend Discovery AI Agent | Surfaces consumer and market trends and writes a trend report | — |
 | Competitor Monitoring AI Agent | Tracks competitor listings and produces a competitor report | — |
 | AI Insight & Content Agent | Turns the trend and competitor reports into insights and a content strategy | — |
-| Final Project | Video presentation and conclusion | — |
+| Final Project | Video presentation and conclusion | — | [Youtube](https://youtu.be/cPmrv-orutE?si=EXNw4KJsmyh9uEVG)
 
 #### Extern, Amazon Project — Data Science
 Project Overview: 
