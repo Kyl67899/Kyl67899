@@ -250,10 +250,25 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 
 | Project | Stack | Status |
 | --- | --- | --- |
-| Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg)
-| YouCam API E-Commerce | Full-stack, OCR, Computer Vision | Not in production |
 | NFL Big Data Hackathon (Kaggle) | Python, Tableau, Google Colab | Write-up and repo coming soon |
-| AI Tableau Interactive Dashboard | Claude, LLM, Python, any files | https://claude.ai/artifact/CFi73QLki7GnwYkZpUYAFq
+| AI Tableau Interactive Dashboard | Claude, LLM, Python, any files | https://claude.ai/artifact/CFi73QLki7GnwYkZpUYAFq |
+| Build with AI - PICO Space Program - Frontier AI can now do spatial design and development. Build with your favorite agents and the PICO CLI. 45+ ways to win. No Headset Needed. |
+| Twilio Voice AI Hackathon - Build AI agents people actually want to talk to |
+| AI in Finance: Investing & Financial Decisions - Build AI for investing and smarter financial decisions. Test ideas in portfolios, markets, risk, and financial access—then show your evidence and limitations. |
+| Deck the Pixels - A holiday design challenge with Nano Banana in Adobe Photoshop |
+| Meta VR Start Developer Competition 2026 - Accelerate your VR development journey with Meta VR Start and compete for $1M in cash prizes |
+| YouCam API Skin AI & eCommerce VTO Hackathon - Build with the YouCam API to Shape the Future of Skincare, Beauty, Fashion and eCommerce - Compete for Top Prizes |
+| Build, Ship, Shape: Amazon Developer Hackathon - Build across Amazon Devices and shape what's next. Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg) | 
+| Hyperbloom October- UI/UX and Web Design |
+| Hackabull VII, Tampa, FL, USA - Come. Build. Conquer. |
+| HackUSF 2026 - Tampa, FL, USA - Google Developer Group at USF presents Build with AI. Join us to engage with companies, meet new friends, and build something new!
+| GitLab AI Hackathon - You Orchestrate. AI Accelerates. |
+| LMA EDGE Hackathon - Loan markets reimagined: practical, commercial, and scalable solutions for the multi-trillion dollar loan market. |
+| Codegeist 2025: Atlassian Williams Racing Edition - Accelerate innovation: Build on Forge, extend Jira, Confluence, Bitbucket, and more— win your share of $120K. |
+| Yelp AI API Hackathon - Create an app using Yelp's new conversational AI API which supports business discovery, comparisons and restaurant reservations
+| FIBO Hackathon - Build the Future of Creative Control with Scale | 
+| Hack with MLH and DigitalOcean: NYC - Calling all developers! Major League Hacking (MLH) and DigitalOcean are hosting an AI hackathon right in New York City on December 12-13, and we’d love to see you there! | 
+| Global Hack Week: AI/ML - Spend a week hacking with the MLH community at Global Hack Week: AI/ML Week!
 
 ### Java
 
