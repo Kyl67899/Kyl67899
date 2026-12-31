@@ -137,11 +137,11 @@ Websites built and redesigned for small businesses through Contra and Twine.
 | --- | --- | --- |
 | Zaniboni Lighting Redesign | Custom code | [Visit](https://zaniboni-lightning.vercel.app) |
 | Turbo Glass Car Wash Redesign | WordPress | [Visit](https://turboglass.vercel.app) |
-| Myna E-Commerce Website | WordPress | [Visit](https://myna-ecommerce-app.vercel.app) |
+| Myna E-Commerce Website | Next.js, tailwindcss, shadnui, mongodb | [Visit](https://myna-ecommerce-app.vercel.app) |
 | DJ Ticket System Website | WordPress | [Visit](https://spinticket.vercel.app) |
 | Dental Smile Studio | WordPress | [Visit](https://clearsmilestudio.vercel.app) |
 | Soleil Tanning Studio | WordPress | [Visit](https://tanning-studiio.vercel.app) |
-| Meridian Apartment | WordPress | [Visit](https://luxary-apartmentv2.vercel.app) |
+| Meridian Apartment | next.js, tailwindcss, shandui, LLM, talk to the ai and describe the scene of the room as you would if you were to rent in real life | [Visit](https://luxary-apartmentv2.vercel.app) |
 | Elite Cuts Barbershop | WordPress | [Visit](https://barbershop-jb1k.vercel.app) |
 | Breeze Tech HVAC | WordPress | [Visit](https://breeze-tech-hvac.vercel.app) |
 | Construction Co | WordPress | [Visit](https://construction-website-livid.vercel.app) |
@@ -153,6 +153,7 @@ Websites built and redesigned for small businesses through Contra and Twine.
 | FreshPineGreen | WordPress | — |
 | Electrical E-Commerce Store | Shopify | — |
 | Blog Website | Headless WordPress | — |
+| Prompt Library | Next.js, TailwindCSS, MongoDB, ShadnUI | [Youtube](https://youtu.be/fpohGedsawc?si=h1tBG1a9q9IdHwtt)
 
 ### Mobile Apps
 
@@ -248,7 +249,7 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 
 | Project | Stack | Status |
 | --- | --- | --- |
-| Amazon Fire TV App | — | Not in production |
+| Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg)
 | YouCam API E-Commerce | Full-stack, OCR, Computer Vision | Not in production |
 | NFL Big Data Hackathon (Kaggle) | Python, Tableau, Google Colab | Write-up and repo coming soon |
 | AI Tableau Interactive Dashboard | Claude, LLM, Python, any files | https://claude.ai/artifact/CFi73QLki7GnwYkZpUYAFq
