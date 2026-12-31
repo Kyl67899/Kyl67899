@@ -248,6 +248,9 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 
 ### Hackathons
 
+<details>
+<summary><strong>Hackathon</strong></summary>
+
 | Project | Stack | Status |
 | --- | --- | --- |
 | NFL Big Data Hackathon (Kaggle) | Python, Tableau, Google Colab | Write-up and repo coming soon |
@@ -269,6 +272,9 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 | FIBO Hackathon - Build the Future of Creative Control with Scale | 
 | Hack with MLH and DigitalOcean: NYC - Calling all developers! Major League Hacking (MLH) and DigitalOcean are hosting an AI hackathon right in New York City on December 12-13, and we’d love to see you there! | 
 | Global Hack Week: AI/ML - Spend a week hacking with the MLH community at Global Hack Week: AI/ML Week!
+  
+</details>
+
 
 ### Java
 
