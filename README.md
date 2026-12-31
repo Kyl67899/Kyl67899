@@ -198,7 +198,7 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 ### Externships
 
-#### Extern, Pfizer Project
+#### Extern, Pfizer Project [Github](https://github.com/Kyl67899/Pfizer-Advanced-AI-Powered-Document-Insights-Data-Extraction-Externship)
 
 Project Overview: 
 I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
@@ -211,7 +211,7 @@ Tools used: Python, RAG, OCR Engine, Google Colab, Presentation, Communication, 
 | Data Extraction using Python and Comparing the analyses | | — | [Colab](https://docs.google.com/document/d/1bEEpW6LrT37YSPE7dc3-t9HnEwTZsgv-jqokEzJlAro/edit?usp=sharing)
 | Final Project | Video presentation and conclusion | — |
 
-#### Extern, WayFair project — AI Automation with N8N
+#### Extern, WayFair project — AI Automation with N8N [Github](https://github.com/Kyl67899/Wayfair-n8n-AI-Agent-Engineering-Externship)
 Project Overview: 
 
 Tools used: N8N, Docker, Presentation, Communication, Slack
@@ -224,7 +224,7 @@ Tools used: N8N, Docker, Presentation, Communication, Slack
 | AI Insight & Content Agent | Turns the trend and competitor reports into insights and a content strategy | — |
 | Final Project | Video presentation and conclusion | — | [Youtube](https://youtu.be/cPmrv-orutE?si=EXNw4KJsmyh9uEVG)
 
-#### Extern, Amazon Project — Data Science
+#### Extern, Amazon Project — Data Science [Github](https://github.com/Kyl67899/Extern_Amazon_internship)
 Project Overview: 
 
 Tools used: Python, Pandas, Text Preprocessing in Google Colab, Presentation, Communication, Slack
@@ -236,7 +236,7 @@ Tools used: Python, Pandas, Text Preprocessing in Google Colab, Presentation, Co
 | Final Project | Full analysis with a Google Slides presentation | — |
 | Video Presentation and Conclusion | Recorded walkthrough of the final project | [Loom](https://www.loom.com/share/db79ea8fd2c94defbbd08b2d7b05ee06) |
 
-#### Extern, Outamation Project — AI/ML
+#### Extern, Outamation Project — AI/ML [Github](https://github.com/Kyl67899/Outamation_Externship_internship)
 
 Project Overview: 
 An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
