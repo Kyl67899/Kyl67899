@@ -170,14 +170,14 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 
 | Project | Stack | Links |
 | --- | --- | --- |
-| Recipe Helper Bot | Google Gemini, Gradio, OCR, EasyPDF | [Demo](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
-| Airport Flight Assistant with Real-Time Information | Google Gemini, Gradio, OCR, EasyPDF | [Demo](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
-| Multi-Doc Intelligence Hub | Google Gemini, Gradio, OCR, EasyPDF | — |
+| Recipe Helper Bot | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
+| Airport Flight Assistant with Real-Time Information | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
+| Fullstack Multi-Doc Intelligence Hub | OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — |
 | Real Estate AI Intelligence Document Assistant | Google Gemini, Gradio, OCR, EasyPDF | — |
 
 ### Data Science & Machine Learning
 
-**LetsGrowMore virtual internship** — all tasks completed in Python. [Repo](https://github.com/Kyl67899/lgmvip-data-science)
+**LetsGrowMore Virtual Internship** — All Tasks Completed in Python. [Repo](https://github.com/Kyl67899/lgmvip-data-science)
 
 | Project | Method | Links |
 | --- | --- | --- |
@@ -190,11 +190,12 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 ### Externships
 
-#### Pfizer — Python, RAG, LLM, OCR
+#### Extern externship, Pfizer Project
 
-Project Overview: I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
+Project Overview: 
+I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
 
-Tools used: Python, RAG, OCR Engine, Google Colab
+Tools used: Python, RAG, OCR Engine, Google Colab, Presentation, Communication, Slack
 
 | Project | What it does |
 | --- | --- |
@@ -203,10 +204,10 @@ Tools used: Python, RAG, OCR Engine, Google Colab
 
 | Final Project | Video presentation and conclusion | — |
 
-#### Wayfair — AI Automation with N8N
+#### Extern, WayFair project — AI Automation with N8N
 Project Overview: 
 
-Tools used: 
+Tools used: N8N, Docker, Presentation, Communication, Slack
 
 | Project | What it does |
 | --- | --- |
@@ -216,10 +217,10 @@ Tools used:
 | AI Insight & Content Agent | Turns the trend and competitor reports into insights and a content strategy | — |
 | Final Project | Video presentation and conclusion | — |
 
-#### Amazon — Data Science
+#### Extern, Amazon Project — Data Science
 Project Overview: 
 
-Tools used: Python, Pandas, and text preprocessing in Google Colab.
+Tools used: Python, Pandas, Text Preprocessing in Google Colab, Presentation, Communication, Slack
 
 | Project | What it does | Link |
 | --- | --- | --- |
@@ -228,11 +229,12 @@ Tools used: Python, Pandas, and text preprocessing in Google Colab.
 | Final Project | Full analysis with a Google Slides presentation | — |
 | Video Presentation and Conclusion | Recorded walkthrough of the final project | [Loom](https://www.loom.com/share/db79ea8fd2c94defbbd08b2d7b05ee06) |
 
-#### Outmation — Data Science
+#### Extern, Outamation Project — AI/ML
 
-Project Overview: An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
+Project Overview: 
+An Outamation externship focused on applying AI to convert large, unstructured mortgage document collections into searchable, structured data.
 
-Tools used:
+Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 
 | Project | Stack | Link |
 | --- | --- | --- |
