@@ -163,7 +163,7 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 | --- | --- | --- |
 | Weather App | React Native, Expo | [Repo](https://github.com/Kyl67899/Weather_App_expo) | [Live](https://morrow-weather-project.onrender.com/)
 | SafeRide App | React Native, Expo, Appwrite, Tailwind CSS, shadcn/ui | [GitHub](https://github.com/Kyl67899) |
-| Myna Ecommerce App | React Native, Expo, Appwrite, Tailwind CSS, shadcn/ui, Appwrite, YouCam API | [GitHub](https://github.com/Kyl67899) |
+| Myna Ecommerce App | React Native, Expo, Appwrite, Tailwind CSS, shadcn/ui, Appwrite, YouCam API | [Live](https://myna-ecommerce-youcam-app-main.vercel.app/) |
 | Intelligent Document AI Agent App (flights, food, OCR documents) | React Native, Expo, Python (Flask), PyMuPDF, EasyPDF, Tesseract, LLMs (Claude, Gemini, local), Appwrite, S3 | — |
 | Food App (OCR, computer vision) | React Native, Expo, PyMuPDF, EasyPDF, Tesseract, LLMs (Claude, Gemini, local), Appwrite, AWS S3 | — |
 | Coder Remind App (developer health tracking via Apple, Samsung, Google, and LG health data) | React Native, Expo, LLMs (Claude, Gemini, local), Appwrite, S3 | — |
