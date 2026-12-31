@@ -259,7 +259,7 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 | Twilio Voice AI Hackathon - Build AI agents people actually want to talk to |
 | AI in Finance: Investing & Financial Decisions - Build AI for investing and smarter financial decisions. Test ideas in portfolios, markets, risk, and financial access—then show your evidence and limitations. |
 | Deck the Pixels - A holiday design challenge with Nano Banana in Adobe Photoshop |
-| Meta VR Start Developer Competition 2026 - Accelerate your VR development journey with Meta VR Start and compete for $1M in cash prizes |
+| Meta VR Start Developer Competition 2026 - Accelerate your VR development journey with Meta VR Start |
 | YouCam API Skin AI & eCommerce VTO Hackathon - Build with the YouCam API to Shape the Future of Skincare, Beauty, Fashion and eCommerce |
 | Build, Ship, Shape: Amazon Developer Hackathon - Build across Amazon Devices and shape what's next. Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg) | 
 | Hyperbloom October - UI/UX and Web Design |
