@@ -69,7 +69,7 @@ Contact me for freelance work.
 
 | Project | Stack | Status | Link |
 | --- | --- | --- | --- |
-| FullStack Recipe | Next.js, Firebase, Tailwind CSS, REST API, Python (computer vision, OCR, ML) | In progress | [recipehub.dev](https://recipehub.dev) |
+| FullStack Recipe | Next.js, Firebase, Tailwind CSS, REST API, Python (computer vision, OCR, ML) | In progress | [recipehub.dev](https://recipehub.dev) | [Youtube](https://youtu.be/_tAhso-CTNA?si=rYkmKL10mTBmrbIq)
 | Twitter Clone | Next.js, MUI, Tailwind CSS, Firebase | Completed | [Live](https://twitterclone-project.vercel.app) |
 | Power Pro Electrical | Next.js, Tailwind CSS, Resend, Firebase | Completed | [Live](https://electricalwebsite.vercel.app) |
 | Bike Store | React, CSS, Firebase | Completed | [Live](https://thebikestore.vercel.app) |
@@ -171,7 +171,7 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 
 | Project | Stack | Links |
 | --- | --- | --- |
-| Recipe Helper Bot | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
+| Recipe Helper Bot | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides] | [DOC](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtu.be/_tAhso-CTNA?si=rYkmKL10mTBmrbIq) |
 | Airport Flight Assistant with Real-Time Information | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
 | Fullstack Multi-Doc Intelligence Hub | OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — | [Demo](https://youtu.be/2hvxqZPHMVU?si=gIgE7s6lHoynrzma)
 | Real Estate AI Intelligence Document Assistant | Google Gemini, Gradio, OCR, EasyPDF | — |
