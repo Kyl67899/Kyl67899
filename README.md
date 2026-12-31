@@ -115,7 +115,7 @@ Challenges from my [Frontend Mentor profile](https://www.frontendmentor.io/profi
 
 | Project | Stack | Status | Link |
 | --- | --- | --- | --- |
-| Recipe App | React, REST API, Tailwind CSS | Completed | [Live](https://recipe--page.vercel.app) |
+| Recipe App | React, REST API, Tailwind CSS | Completed | [Live](https://recipe--page.vercel.app) | [Youtube](https://youtu.be/_tAhso-CTNA?si=rYkmKL10mTBmrbIq)
 | Social Media Profile | React, Tailwind CSS, JavaScript | Completed | [Live](https://sociallinkprofile.vercel.app) |
 | QR Code | React, Bootstrap, CSS | Completed | — |
 | Blog Card | HTML, CSS, JavaScript, Tailwind CSS | Completed | [Live](https://blog-card-profile.vercel.app/) |
