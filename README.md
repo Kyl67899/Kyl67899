@@ -170,7 +170,6 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 | Weather App | React Native, Expo | [Repo](https://github.com/Kyl67899/Weather_App_expo) | [Live](https://morrow-weather-project.onrender.com/)
 | SafeRide App | React Native, Expo, Appwrite, Tailwind CSS, shadcn/ui | [GitHub](https://github.com/Kyl67899) |
 | Myna Ecommerce App | React Native, Expo, Appwrite, Tailwind CSS, shadcn/ui, Appwrite, YouCam API | [Live](https://myna-ecommerce-youcam-app-main.vercel.app/) |
-| Intelligent Document AI Agent App (flights, food, OCR documents) | React Native, Expo, Python (Flask), PyMuPDF, EasyPDF, Tesseract, LLMs (Claude, Gemini, local), Appwrite, S3 | — |
 | Food App (OCR, computer vision) | React Native, Expo, PyMuPDF, EasyPDF, Tesseract, LLMs (Claude, Gemini, local), Appwrite, AWS S3 | — |
 | Coder Remind App (developer health tracking via Apple, Samsung, Google, and LG health data) | React Native, Expo, LLMs (Claude, Gemini, local), Appwrite, S3 | — |
 
@@ -180,8 +179,9 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 | --- | --- | --- |
 | Recipe Helper Bot | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides] | [DOC](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtu.be/_tAhso-CTNA?si=rYkmKL10mTBmrbIq) |
 | Airport Flight Assistant with Real-Time Information | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
-| Fullstack Multi-Doc Intelligence Hub | OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — | [Demo](https://youtu.be/2hvxqZPHMVU?si=gIgE7s6lHoynrzma)
-| Real Estate AI Intelligence Document Assistant | Google Gemini, Gradio, OCR, EasyPDF | — |
+| Fullstack Multi-Doc Intelligence Hub | Python (Flask), LLMs (Claude, Gemini, local), OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — | [Demo](https://youtu.be/2hvxqZPHMVU?si=gIgE7s6lHoynrzma)
+| Intelligent Document AI Agent App (flights, food, OCR documents) |  | — |
+| Real Estate AI Intelligence Document Assistant | Python (Flask), LLMs (Claude, Gemini, local), OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — |
 
 ### Data Science & Machine Learning
 
