@@ -141,17 +141,17 @@ Challenges from my [Frontend Mentor profile](https://www.frontendmentor.io/profi
 | Zaniboni Lighting Redesign | Custom code | [Visit](https://zaniboni-lightning.vercel.app) | [Video](https://youtu.be/uR8Y54dNLqs?si=BAB48p5fk-7vgupQ)
 | Turbo Glass Car Wash Redesign | WordPress | [Visit](https://turboglass.vercel.app) |
 | Myna E-Commerce Website | Next.js, tailwindcss, shadnui, mongodb | [Visit](https://myna-ecommerce-app.vercel.app) |
-| DJ Ticket System Website | WordPress | [Visit](https://spinticket.vercel.app) |
-| Dental Smile Studio | WordPress | [Visit](https://clearsmilestudio.vercel.app) |
-| Soleil Tanning Studio | WordPress | [Visit](https://tanning-studiio.vercel.app) |
-| Meridian Apartment | next.js, tailwindcss, shandui, LLM, talk to the ai and describe the scene of the room as you would if you were to rent in real life | [Visit](https://luxary-apartmentv2.vercel.app) |
-| Elite Cuts Barbershop | WordPress | [Visit](https://barbershop-jb1k.vercel.app) |
-| Breeze Tech HVAC | WordPress | [Visit](https://breeze-tech-hvac.vercel.app) |
-| Construction Co | WordPress | [Visit](https://construction-website-livid.vercel.app) |
-| Electrical Website | WordPress | [Visit](https://electricalwebsite.vercel.app) |
-| Lawn Care Service | WordPress | [Visit](https://lawn-care-service.vercel.app) |
-| Yoga Website | WordPress | [Visit](https://yoga-studio-website-green.vercel.app) |
-| Milan Pole Dance Studio Page Redesign | WordPress | — |
+| DJ Ticket System Website | Next.js, tailwindcss, shadnui, resend, livekit for stream, AI agent, Database: MongoDB | [Visit](https://spinticket.vercel.app) |
+| Dental Smile Studio | Next.js, tailwindcss, shadnui, resend | [Visit](https://clearsmilestudio.vercel.app) |
+| Soleil Tanning Studio | Next.js, tailwindcss, shadnui, resend | [Visit](https://tanning-studiio.vercel.app) |
+| Meridian Apartment | Next.js, tailwindcss, shandui, LLM, talk to the ai and describe the scene of the room as you would if you were to rent in real life | [Visit](https://luxary-apartmentv2.vercel.app) |
+| Elite Cuts Barbershop | Next.js, tailwindcss, shadnui, resend | [Visit](https://barbershop-jb1k.vercel.app) |
+| Breeze Tech HVAC | Lovable | [Visit](https://breeze-tech-hvac.vercel.app) |
+| Construction Co | Lovable | [Visit](https://construction-website-livid.vercel.app) |
+| Electrical Website | Lovable | [Visit](https://electricalwebsite.vercel.app) |
+| Lawn Care Service | Next.js, tailwindcss, shadnui, resend | [Visit](https://lawn-care-service.vercel.app) |
+| Yoga Website | Next.js, tailwindcss, shadnui, resend | [Visit](https://yoga-studio-website-green.vercel.app) |
+| Milan Pole Dance Studio Page Redesign | Custom code: Next.js, tailwindcss, shadnui, resend | — | https://milan-pole-dance-studio-page-redesi-theta.vercel.app
 | Safe Ride Share Landing Page and App | WordPress | — |
 | FreshPineGreen | WordPress | — |
 | Electrical E-Commerce Store | Shopify | — |
