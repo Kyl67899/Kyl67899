@@ -262,12 +262,11 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 | Meta VR Start Developer Competition 2026 - Accelerate your VR development journey with Meta VR Start and compete for $1M in cash prizes |
 | YouCam API Skin AI & eCommerce VTO Hackathon - Build with the YouCam API to Shape the Future of Skincare, Beauty, Fashion and eCommerce |
 | Build, Ship, Shape: Amazon Developer Hackathon - Build across Amazon Devices and shape what's next. Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg) | 
-| Hyperbloom October- UI/UX and Web Design |
-| Hackabull VII, Tampa, FL, USA - Come. Build. Conquer. |
+| Hyperbloom October - UI/UX and Web Design |
 | HackUSF 2026 - Tampa, FL, USA - Google Developer Group at USF presents Build with AI. Join us to engage with companies, meet new friends, and build something new!
 | GitLab AI Hackathon - You Orchestrate. AI Accelerates. |
 | LMA EDGE Hackathon - Loan markets reimagined: practical, commercial, and scalable solutions for the multi-trillion dollar loan market. |
-| Codegeist 2025: Atlassian Williams Racing Edition - Accelerate innovation: Build on Forge, extend Jira, Confluence, Bitbucket, |
+| Codegeist 2025: Atlassian Williams Racing Edition - Accelerate innovation: Build on Forge, extend Jira, Confluence, Bitbucket |
 | Yelp AI API Hackathon - Create an app using Yelp's new conversational AI API which supports business discovery, comparisons and restaurant reservations
 | FIBO Hackathon - Build the Future of Creative Control with Scale | 
 | Hack with MLH and DigitalOcean: NYC - Calling all developers! Major League Hacking (MLH) and DigitalOcean are hosting an AI hackathon right in New York City | 
