@@ -201,7 +201,6 @@ Tools used: Python, RAG, OCR Engine, Google Colab, Presentation, Communication, 
 | --- | --- |
 | Learned Python for AI-Powered Document Processing | — | [Colab](https://colab.research.google.com/drive/1aSNgAnd4VBjwX2otzmR9xITmJJWahs5a?usp=sharing)
 | Data Extraction using Python and Comparing the analyses | | — | [Colab](https://docs.google.com/document/d/1bEEpW6LrT37YSPE7dc3-t9HnEwTZsgv-jqokEzJlAro/edit?usp=sharing)
-
 | Final Project | Video presentation and conclusion | — |
 
 #### Extern, WayFair project — AI Automation with N8N
