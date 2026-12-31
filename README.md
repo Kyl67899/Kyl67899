@@ -173,7 +173,7 @@ Cross-platform IOS and Android apps built with Expo and React Native. None are i
 | --- | --- | --- |
 | Recipe Helper Bot | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
 | Airport Flight Assistant with Real-Time Information | Google Gemini, Gradio, OCR Engine: EasyPDF | [Demo - Temporary not working](https://b630a486424d350548.gradio.live/) · [Slides](https://docs.google.com/presentation/d/1Cup9Ne0TSRB-ulvyKyAfZ-1GRFsFCv9y6xIuUgEe3rg/edit?usp=sharing) · [Video](https://youtube.com/shorts/olcgbU0PnBM?feature=share) |
-| Fullstack Multi-Doc Intelligence Hub | OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — |
+| Fullstack Multi-Doc Intelligence Hub | OCR Engine (PaddleOCR, TesseractOCR, EasyPDF, PyMuPDF), Next.js (Frontend), Python (Backend), LLM, AWS Storage, Localstorage, llama | — | [Demo](https://youtu.be/2hvxqZPHMVU?si=gIgE7s6lHoynrzma)
 | Real Estate AI Intelligence Document Assistant | Google Gemini, Gradio, OCR, EasyPDF | — |
 
 ### Data Science & Machine Learning
