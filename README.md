@@ -191,7 +191,7 @@ More analysis work: [AI Planet portfolio](https://github.com/Kyl67899/AI_Planet_
 
 ### Externships
 
-#### Extern externship, Pfizer Project
+#### Extern, Pfizer Project
 
 Project Overview: 
 I compared LLM training and generation mechanics, documenting how token-prediction and context lead models to compose fluent yet sometimes confidently incorrect outputs.
