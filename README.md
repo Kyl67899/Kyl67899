@@ -21,7 +21,7 @@ Contact me for freelance work.
 
 - **Open to:** entry-level Web Developer, Software Engineer, and Frontend / Full-Stack Developer roles, plus freelance and open-source work
 - **Proficient in:** HTML, CSS, JavaScript, React, Next.js, TailwindCSS, Bootstrap, shadcn/ui, MUI, Firebase, MongoDB, Python, SQL
-- **Currently learning:** Java, backend Engineering, Machine Learning, Data Science, Electron.js (desktop application), React-Native
+- **Currently learning:** Java, backend Engineering, Machine Learning, Data Science, Electron.js (desktop application), React-Native, AWS
 
 ## Tech Stack
 
