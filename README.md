@@ -138,7 +138,7 @@ Challenges from my [Frontend Mentor profile](https://www.frontendmentor.io/profi
 
 | Project | Type | Live |
 | --- | --- | --- |
-| Zaniboni Lighting Redesign | Custom code | [Visit](https://zaniboni-lightning.vercel.app) | [Video](https://youtu.be/uR8Y54dNLqs?si=BAB48p5fk-7vgupQ)
+| Zaniboni Lighting Redesign - Not real business website | Custom code | [Visit](https://zaniboni-lightning.vercel.app) | [Video](https://youtu.be/uR8Y54dNLqs?si=BAB48p5fk-7vgupQ)
 | Turbo Glass Car Wash Redesign | WordPress | [Visit](https://turboglass.vercel.app) |
 | Myna E-Commerce Website | Next.js, tailwindcss, shadnui, mongodb | [Visit](https://myna-ecommerce-app.vercel.app) |
 | DJ Ticket System Website | Next.js, tailwindcss, shadnui, resend, livekit for stream, AI agent, Database: MongoDB | [Visit](https://spinticket.vercel.app) |
