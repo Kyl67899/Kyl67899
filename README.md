@@ -131,7 +131,10 @@ Challenges from my [Frontend Mentor profile](https://www.frontendmentor.io/profi
 
 ### Client & Freelance Work
 
-Websites built and redesigned for small businesses through Contra and Twine.
+<details>
+  <summary>
+    Websites built and redesigned for small businesses through Contra and Twine.
+  </summary>
 
 | Project | Type | Live |
 | --- | --- | --- |
@@ -154,6 +157,9 @@ Websites built and redesigned for small businesses through Contra and Twine.
 | Electrical E-Commerce Store | Shopify | — |
 | Blog Website | Headless WordPress | — |
 | Prompt Library | Next.js, TailwindCSS, MongoDB, ShadnUI | [Youtube](https://youtu.be/fpohGedsawc?si=h1tBG1a9q9IdHwtt)
+  
+</details>
+
 
 ### Mobile Apps
 
