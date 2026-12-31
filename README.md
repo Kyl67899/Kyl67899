@@ -267,7 +267,7 @@ Tools used: Python, RAG, OCR Engine, LLM, Presentation, Communication, Slack
 | Deck the Pixels - A holiday design challenge with Nano Banana in Adobe Photoshop |
 | Meta VR Start Developer Competition 2026 - Accelerate your VR development journey with Meta VR Start |
 | YouCam API Skin AI & eCommerce VTO Hackathon - Build with the YouCam API to Shape the Future of Skincare, Beauty, Fashion and eCommerce |
-| Build, Ship, Shape: Amazon Developer Hackathon - Build across Amazon Devices and shape what's next. Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg) | 
+| Build, Ship, Shape: Amazon Developer Hackathon - Build across Amazon Devices and shape what's next. Amazon Fire TV App | — | Not in production | [Youtube](https://youtu.be/wjBvINln7uE?si=ORSXC96LpLrrzCyg) | [Github](https://github.com/Kyl67899/DevPost_Hackathon_AmazonFireTV)
 | Hyperbloom October - UI/UX and Web Design |
 | HackUSF 2026 - Tampa, FL, USA - Google Developer Group at USF presents Build with AI. Join us to engage with companies, meet new friends, and build something new!
 | GitLab AI Hackathon - You Orchestrate. AI Accelerates. |
