@@ -151,7 +151,7 @@ Challenges from my [Frontend Mentor profile](https://www.frontendmentor.io/profi
 | Electrical Website | Lovable | [Visit](https://electricalwebsite.vercel.app) |
 | Lawn Care Service | Next.js, tailwindcss, shadnui, resend | [Visit](https://lawn-care-service.vercel.app) |
 | Yoga Website | Next.js, tailwindcss, shadnui, resend | [Visit](https://yoga-studio-website-green.vercel.app) |
-| Milan Pole Dance Studio Page Redesign | Custom code: Next.js, tailwindcss, shadnui, resend | — | https://milan-pole-dance-studio-page-redesi-theta.vercel.app
+| Milan Pole Dance Studio Page Redesign | Custom code: Next.js, tailwindcss, shadnui, resend | — | [Visit](https://milan-pole-dance-studio-page-redesi-theta.vercel.app)
 | Safe Ride Share Landing Page and App | WordPress | — |
 | FreshPineGreen | WordPress | — |
 | Electrical E-Commerce Store | Shopify | — |
